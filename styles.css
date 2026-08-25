@@ -37,6 +37,7 @@
 html{
   scroll-behavior:smooth;
   color-scheme:dark;
+  overflow-x:hidden;
 }
 
 body{
@@ -45,6 +46,8 @@ body{
   background:var(--je-black);
   -webkit-font-smoothing:antialiased;
   color-scheme:dark;
+  overflow-x:hidden;
+  max-width:100%;
 }
 
 h1,h2,h3,h4,.display-font{font-family:var(--font-display); letter-spacing:-0.01em; color:var(--je-text);}
@@ -692,18 +695,23 @@ body.is-loaded{opacity:1; transition:opacity .6s var(--ease-smooth);}
 .btn-je:hover{box-shadow:0 10px 28px -10px rgba(255,176,32,.55);}
 
 /* ---------- Tarjetas de servicio: anillo de brillo giratorio ---------- */
+@property --je-angle{
+  syntax:'<angle>';
+  inherits:false;
+  initial-value:0deg;
+}
 .svc-card{position:relative; isolation:isolate;}
 .svc-card::before{
   content:"";
   position:absolute; inset:-1px;
-  background:conic-gradient(from 0deg, var(--je-teal), var(--je-amber), var(--je-teal-dark), var(--je-teal));
+  background:conic-gradient(from var(--je-angle), var(--je-teal), var(--je-amber), var(--je-teal-dark), var(--je-teal));
   opacity:0; filter:blur(7px);
   z-index:-1;
   transition:opacity .4s ease;
   animation:rotateGlow 5s linear infinite;
 }
 .svc-card:hover::before{opacity:.5;}
-@keyframes rotateGlow{to{transform:rotate(360deg);}}
+@keyframes rotateGlow{to{--je-angle:360deg;}}
 
 /* ---------- Galería: barrido de escaneo al pasar el mouse ---------- */
 .gal-item::after{
