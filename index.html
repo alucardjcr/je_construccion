@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#0B0F0E">
+<title>JE Construcción | Ingeniería en Construcción</title>
+<meta name="description" content="JE Construcción — Ingeniería en construcción: quinchos, piscinas, estructuras metálicas y toda obra en terreno o vivienda.">
+
+<!-- Favicon -->
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+
+<!-- Bootstrap 5.3.3 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Estilos propios -->
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg je-navbar fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#inicio">
+      <img src="assets/img/logo.png" alt="Logo JE Construcción" class="je-logo-img">
+      <span>
+        <span class="brand-text d-block">JE Construcción</span>
+        <span class="brand-sub">Ing. Construcción</span>
+      </span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Abrir menú" style="border-color:rgba(255,255,255,.3);">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proceso">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+        <li class="nav-item"><a class="nav-link" href="#clientes">Nuestros Clientes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+          <a class="btn btn-je" href="#contacto">Cotizar proyecto</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="je-hero" id="inicio">
+  <div class="grid-overlay"></div>
+  <div class="scan-line"></div>
+  <div class="glow"></div>
+  <div class="container position-relative pt-5 mt-4">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="hero-kicker mb-3 hero-anim hero-anim-1">// Ingeniería en construcción</div>
+        <h1 class="hero-title mb-4 hero-anim hero-anim-2">Convertimos planos en <span>estructuras reales</span>, sobre tu terreno.</h1>
+        <p class="hero-lead hero-anim hero-anim-3">Quinchos, piscinas, estructuras metálicas y toda obra que tu terreno o vivienda necesite — ejecutada con criterio de ingeniería, de principio a fin.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4 hero-anim hero-anim-4">
+          <a href="#contacto" class="btn btn-je">Solicitar cotización</a>
+          <a href="#servicios" class="btn btn-je">Ver servicios</a>
+        </div>
+        <div class="hero-stats hero-anim hero-anim-5" id="heroStats">
+          <div>
+            <div class="stat-num" data-count-to="12" data-prefix="+" data-suffix="">0</div>
+            <div class="stat-label">Años de obra</div>
+          </div>
+          <div>
+            <div class="stat-num" data-count-to="80" data-prefix="" data-suffix="+">0</div>
+            <div class="stat-label">Proyectos ejecutados</div>
+          </div>
+          <div>
+            <div class="stat-num" data-count-to="100" data-prefix="" data-suffix="%">0</div>
+            <div class="stat-label">Con respaldo técnico</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 hero-anim hero-anim-6">
+        <!-- Carrusel de proyectos -->
+        <div class="hero-carousel-wrap blueprint-frame">
+          <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Foto 2"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Foto 3"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Foto 4"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4" aria-label="Foto 5"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5" aria-label="Foto 6"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="6" aria-label="Foto 7"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="7" aria-label="Foto 8"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="8" aria-label="Foto 9"></button>
+              <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="9" aria-label="Foto 10"></button>
+            </div>
+
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=1200&q=80" alt="Estructura de vivienda en construcción">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1696846912293-9a8013e17403?auto=format&fit=crop&w=1200&q=80" alt="Quincho techado terminado">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?auto=format&fit=crop&w=1200&q=80" alt="Piscina de hormigón terminada">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1609627016501-b862497c7294?auto=format&fit=crop&w=1200&q=80" alt="Estructura metálica en obra">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1602774895672-b553538bceb9?auto=format&fit=crop&w=1200&q=80" alt="Terminación de piscina residencial">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1527359443443-84a48aec73d2?auto=format&fit=crop&w=1200&q=80" alt="Quincho con iluminación">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1509024368907-57294758cfc5?auto=format&fit=crop&w=1200&q=80" alt="Estructura metálica tipo gimnasio">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1200&q=80" alt="Obra general en avance">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1493476523860-a6de6ce1b0c3?auto=format&fit=crop&w=1200&q=80" alt="Armado de estructura de acero">
+              </div>
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f?auto=format&fit=crop&w=1200&q=80" alt="Obra gruesa en construcción">
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+
+            <div class="hero-slide-caption">
+              <div class="hero-tag"><span class="dot"></span> GALERÍA DE PROYECTOS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= SERVICIOS ================= -->
+<section class="section-pad bg-teal-panel" id="servicios">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-7 reveal">
+        <div class="eyebrow mb-3">Qué construimos</div>
+        <h2 class="section-title">Cuatro frentes de obra, <span class="section-title-alt">un mismo estándar.</span></h2>
+        <p class="section-lead">Desde una estructura de esparcimiento hasta una nave industrial: cada proyecto se ejecuta con planificación, cálculo estructural y materiales acordes al uso.</p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Quinchos -->
+      <div class="col-md-6 col-xl-3">
+        <div class="svc-card reveal">
+          <div class="svc-media">
+            <span class="svc-index">01 / QUINCHOS</span>
+            <img src="https://images.unsplash.com/photo-1696846912293-9a8013e17403?auto=format&fit=crop&w=800&q=80" alt="Quincho de madera construido">
+          </div>
+          <div class="svc-body">
+            <h3>Quinchos y espacios de esparcimiento</h3>
+            <p>Estructuras de madera y metal para asado, terraza y vida al aire libre, diseñadas a la medida del terreno.</p>
+            <div class="svc-tags"><span>Techumbre</span><span>Cubierta</span><span>Terraza</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Piscinas -->
+      <div class="col-md-6 col-xl-3">
+        <div class="svc-card reveal">
+          <div class="svc-media">
+            <span class="svc-index">02 / PISCINAS</span>
+            <img src="https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?auto=format&fit=crop&w=800&q=80" alt="Piscina de hormigón terminada">
+          </div>
+          <div class="svc-body">
+            <h3>Construcción de piscinas</h3>
+            <p>Excavación, moldaje, impermeabilización y terminaciones para piscinas residenciales de hormigón armado.</p>
+            <div class="svc-tags"><span>Hormigón</span><span>Impermeab.</span><span>Filtrado</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Estructuras metálicas -->
+      <div class="col-md-6 col-xl-3">
+        <div class="svc-card reveal">
+          <div class="svc-media">
+            <span class="svc-index">03 / METÁLICAS</span>
+            <img src="https://images.unsplash.com/photo-1609627016501-b862497c7294?auto=format&fit=crop&w=800&q=80" alt="Estructura metálica de gran envergadura">
+          </div>
+          <div class="svc-body">
+            <h3>Estructuras metálicas de gran escala</h3>
+            <p>Galpones, gimnasios y naves con perfiles de acero calculados para luces grandes y uso intensivo.</p>
+            <div class="svc-tags"><span>Acero</span><span>Cerchas</span><span>Galpones</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Todo tipo -->
+      <div class="col-md-6 col-xl-3">
+        <div class="svc-card reveal">
+          <div class="svc-media">
+            <span class="svc-index">04 / A MEDIDA</span>
+            <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=800&q=80" alt="Obra general en terreno">
+          </div>
+          <div class="svc-body">
+            <h3>Todo tipo de obra en terreno</h3>
+            <p>Ampliaciones, fundaciones, muros de contención y cualquier proyecto que tu terreno o vivienda requiera.</p>
+            <div class="svc-tags"><span>Ampliación</span><span>Fundaciones</span><span>Muros</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESO / NOSOTROS ================= -->
+<section class="section-pad bg-black-panel" id="proceso">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <div class="about-photo-wrap blueprint-frame reveal">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80" alt="Planificación de obra en terreno">
+          <div class="about-badge">
+            <span class="big">Ing.</span>
+            <span class="small">Cálculo &amp; ejecución en terreno</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="eyebrow mb-3">Cómo trabajamos</div>
+        <h2 class="section-title mb-4">Un proceso pensado como <span class="section-title-alt">un plano de obra.</span></h2>
+
+        <div class="process-step reveal">
+          <div class="process-num">01</div>
+          <div>
+            <h4>Visita y levantamiento en terreno</h4>
+            <p>Evaluamos el terreno o vivienda, restricciones del sitio y factibilidad técnica del proyecto.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">02</div>
+          <div>
+            <h4>Diseño y cálculo estructural</h4>
+            <p>Definimos materialidad, dimensiones y estructura según el uso que tendrá la construcción.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">03</div>
+          <div>
+            <h4>Ejecución de obra</h4>
+            <p>Construcción con maestros propios, control de avance y estándares de calidad en cada etapa.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">04</div>
+          <div>
+            <h4>Entrega y respaldo</h4>
+            <p>Revisión final contigo y respaldo técnico posterior a la entrega de la obra.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERÍA ================= -->
+<section class="section-pad bg-teal-panel" id="galeria">
+  <div class="container">
+    <div class="dim-divider reveal"><span class="mono" style="font-size:.72rem;">GALERÍA</span><span class="dim-line"></span></div>
+    <div class="row mb-5">
+      <div class="col-lg-7 reveal">
+        <h2 class="section-title">Obra en <span class="section-title-alt">terreno.</span></h2>
+        <p class="section-lead">Una muestra de los frentes de trabajo: estructuras, hormigón y montaje.</p>
+      </div>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-md-6 col-lg-3">
+        <div class="gal-item tall reveal">
+          <img src="https://images.unsplash.com/photo-1493476523860-a6de6ce1b0c3?auto=format&fit=crop&w=700&q=80" alt="Armado de estructura metálica">
+          <div class="gal-caption">Montaje estructural</div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="row g-3">
+          <div class="col-12">
+            <div class="gal-item reveal">
+              <img src="https://images.unsplash.com/photo-1602774895672-b553538bceb9?auto=format&fit=crop&w=700&q=80" alt="Terminación de piscina">
+              <div class="gal-caption">Terminación de piscina</div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="gal-item reveal">
+              <img src="https://images.unsplash.com/photo-1527359443443-84a48aec73d2?auto=format&fit=crop&w=700&q=80" alt="Quincho terminado">
+              <div class="gal-caption">Quincho terminado</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="row g-3">
+          <div class="col-12">
+            <div class="gal-item reveal">
+              <img src="https://images.unsplash.com/photo-1509024368907-57294758cfc5?auto=format&fit=crop&w=700&q=80" alt="Estructura metálica de gimnasio">
+              <div class="gal-caption">Estructura tipo gimnasio</div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="gal-item reveal">
+              <img src="https://images.unsplash.com/photo-1535732759880-bbd5c7265e3f?auto=format&fit=crop&w=700&q=80" alt="Grúa en obra">
+              <div class="gal-caption">Montaje en altura</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="gal-item tall reveal">
+          <img src="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f?auto=format&fit=crop&w=700&q=80" alt="Obra gruesa en avance">
+          <div class="gal-caption">Obra gruesa en avance</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="section-pad je-why bg-black-panel">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-7 reveal">
+        <div class="eyebrow light mb-3">Por qué JE Construcción</div>
+        <h2 class="section-title text-white">Criterio de ingeniería en <span style="color:var(--je-teal);">cada metro construido.</span></h2>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="why-item reveal">
+          <div class="num">01</div>
+          <h4>Respaldo técnico</h4>
+          <p>Cada obra se planifica con criterios de cálculo estructural, no a ojo.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-item reveal">
+          <div class="num">02</div>
+          <h4>Un solo interlocutor</h4>
+          <p>El ingeniero a cargo del proyecto es quien supervisa la obra de principio a fin.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-item reveal">
+          <div class="num">03</div>
+          <h4>Materiales acordes al uso</h4>
+          <p>La materialidad se define según la exigencia real de cada estructura.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NUESTROS CLIENTES ================= -->
+<section class="section-pad bg-teal-panel clients-section" id="clientes">
+  <div class="container">
+    <div class="dim-divider reveal"><span class="mono" style="font-size:.72rem;">CLIENTES</span><span class="dim-line"></span></div>
+    <div class="row mb-5">
+      <div class="col-lg-7 reveal">
+        <div class="eyebrow mb-3">Confianza construida en terreno</div>
+        <h2 class="section-title">Empresas y familias que <span class="section-title-alt">confían en nosotros.</span></h2>
+        <p class="section-lead">Un vistazo a algunas de las inmobiliarias, constructoras y empresas que han trabajado con JE Construcción.</p>
+      </div>
+    </div>
+
+    <div class="clients-marquee-wrap reveal">
+      <div class="clients-track">
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-buildings"></i></span>
+        <span class="client-name">Constructora Los Andes</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-building"></i></span>
+        <span class="client-name">Inmobiliaria Cordillera</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-house-door"></i></span>
+        <span class="client-name">Grupo Patagonia Desarrollos</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-house"></i></span>
+        <span class="client-name">Inversiones Maule</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-tools"></i></span>
+        <span class="client-name">Constructora San Cristóbal</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-compass"></i></span>
+        <span class="client-name">Agrícola Valle Central</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-diagram-3"></i></span>
+        <span class="client-name">Inmobiliaria Costa Azul</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-shield-check"></i></span>
+        <span class="client-name">Grupo Bío Bío Construcciones</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-gear"></i></span>
+        <span class="client-name">Constructora Andina</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-cone-striped"></i></span>
+        <span class="client-name">Desarrollos Urbanos Ñuble</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-buildings"></i></span>
+        <span class="client-name">Inmobiliaria Puerto Varas</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-building"></i></span>
+        <span class="client-name">Constructora El Roble</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-house-door"></i></span>
+        <span class="client-name">Grupo Araucanía</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-house"></i></span>
+        <span class="client-name">Inversiones Colchagua</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-tools"></i></span>
+        <span class="client-name">Constructora Portal Sur</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-compass"></i></span>
+        <span class="client-name">Inmobiliaria Los Vilos</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-diagram-3"></i></span>
+        <span class="client-name">Desarrollos Cachapoal</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-shield-check"></i></span>
+        <span class="client-name">Constructora Vista Hermosa</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-gear"></i></span>
+        <span class="client-name">Grupo Rancagua Obras</span>
+      </div>
+      <div class="client-item">
+        <span class="client-logo"><i class="bi bi-cone-striped"></i></span>
+        <span class="client-name">Inmobiliaria Valle Nevado</span>
+      </div>
+      <!-- se repite el set para el loop continuo -->
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-buildings"></i></span>
+        <span class="client-name">Constructora Los Andes</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-building"></i></span>
+        <span class="client-name">Inmobiliaria Cordillera</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-house-door"></i></span>
+        <span class="client-name">Grupo Patagonia Desarrollos</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-house"></i></span>
+        <span class="client-name">Inversiones Maule</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-tools"></i></span>
+        <span class="client-name">Constructora San Cristóbal</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-compass"></i></span>
+        <span class="client-name">Agrícola Valle Central</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-diagram-3"></i></span>
+        <span class="client-name">Inmobiliaria Costa Azul</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-shield-check"></i></span>
+        <span class="client-name">Grupo Bío Bío Construcciones</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-gear"></i></span>
+        <span class="client-name">Constructora Andina</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-cone-striped"></i></span>
+        <span class="client-name">Desarrollos Urbanos Ñuble</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-buildings"></i></span>
+        <span class="client-name">Inmobiliaria Puerto Varas</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-building"></i></span>
+        <span class="client-name">Constructora El Roble</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-house-door"></i></span>
+        <span class="client-name">Grupo Araucanía</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-house"></i></span>
+        <span class="client-name">Inversiones Colchagua</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-tools"></i></span>
+        <span class="client-name">Constructora Portal Sur</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-compass"></i></span>
+        <span class="client-name">Inmobiliaria Los Vilos</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-diagram-3"></i></span>
+        <span class="client-name">Desarrollos Cachapoal</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-shield-check"></i></span>
+        <span class="client-name">Constructora Vista Hermosa</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-gear"></i></span>
+        <span class="client-name">Grupo Rancagua Obras</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo"><i class="bi bi-cone-striped"></i></span>
+        <span class="client-name">Inmobiliaria Valle Nevado</span>
+      </div>
+      <!-- se repite el set para el loop continuo -->
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">CA</span>
+        <span class="client-name">Constructora Los Andes</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">IC</span>
+        <span class="client-name">Inmobiliaria Cordillera</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">GP</span>
+        <span class="client-name">Grupo Patagonia Desarrollos</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">IM</span>
+        <span class="client-name">Inversiones Maule</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">CS</span>
+        <span class="client-name">Constructora San Cristóbal</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">AV</span>
+        <span class="client-name">Agrícola Valle Central</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">IA</span>
+        <span class="client-name">Inmobiliaria Costa Azul</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">GB</span>
+        <span class="client-name">Grupo Bío Bío Construcciones</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">CA</span>
+        <span class="client-name">Constructora Andina</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">DU</span>
+        <span class="client-name">Desarrollos Urbanos Ñuble</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">PV</span>
+        <span class="client-name">Inmobiliaria Puerto Varas</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">CR</span>
+        <span class="client-name">Constructora El Roble</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">GA</span>
+        <span class="client-name">Grupo Araucanía</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">IC</span>
+        <span class="client-name">Inversiones Colchagua</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">PS</span>
+        <span class="client-name">Constructora Portal Sur</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">LV</span>
+        <span class="client-name">Inmobiliaria Los Vilos</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">DC</span>
+        <span class="client-name">Desarrollos Cachapoal</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">VH</span>
+        <span class="client-name">Constructora Vista Hermosa</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">RO</span>
+        <span class="client-name">Grupo Rancagua Obras</span>
+      </div>
+      <div class="client-item" aria-hidden="true">
+        <span class="client-logo">VN</span>
+        <span class="client-name">Inmobiliaria Valle Nevado</span>
+      </div>
+      </div>
+    </div>
+
+    <p class="text-center text-faint mono mt-4 mb-0" style="font-size:.7rem;">*Nombres de referencia — proyecto piloto, aún sin clientes reales cargados.</p>
+  </div>
+</section>
+
+<section class="section-pad bg-black-panel" id="contacto">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-7 reveal">
+        <div class="eyebrow mb-3">Hablemos de tu proyecto</div>
+        <h2 class="section-title">Cuéntanos qué necesitas <span class="section-title-alt">construir.</span></h2>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7 reveal">
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Nombre</label>
+              <input type="text" class="form-control" placeholder="Tu nombre">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Teléfono</label>
+              <input type="tel" class="form-control" placeholder="+56 9 ...">
+            </div>
+            <div class="col-12">
+              <label class="form-label">Correo</label>
+              <input type="email" class="form-control" placeholder="tucorreo@ejemplo.com">
+            </div>
+            <div class="col-12">
+              <label class="form-label">Tipo de proyecto</label>
+              <div class="custom-select" id="projectTypeSelect">
+                <button type="button" class="custom-select-toggle" aria-haspopup="listbox" aria-expanded="false">
+                  <span class="custom-select-value is-placeholder">Selecciona el tipo de proyecto</span>
+                  <i class="bi bi-chevron-down"></i>
+                </button>
+                <ul class="custom-select-menu" role="listbox" tabindex="-1">
+                  <li role="option" tabindex="0">Construcción de ampliaciones de viviendas (dormitorios, salas de estar, cocinas, baños)</li>
+                  <li role="option" tabindex="0">Construcción de baños y cocinas modernas</li>
+                  <li role="option" tabindex="0">Construcción de cabañas y viviendas prefabricadas</li>
+                  <li role="option" tabindex="0">Construcción de cercos, rejas y sistemas de seguridad residencial</li>
+                  <li role="option" tabindex="0">Construcción de estacionamientos y cobertizos para vehículos</li>
+                  <li role="option" tabindex="0">Construcción de galpones agrícolas, industriales o particulares</li>
+                  <li role="option" tabindex="0">Construcción de locales comerciales pequeños y habilitación de espacios</li>
+                  <li role="option" tabindex="0">Construcción de logias, bodegas y espacios de almacenamiento</li>
+                  <li role="option" tabindex="0">Construcción de muros de contención y nivelación de terrenos</li>
+                  <li role="option" tabindex="0">Construcción de oficinas o espacios de trabajo dentro del hogar</li>
+                  <li role="option" tabindex="0">Construcción de portones eléctricos y cierres perimetrales</li>
+                  <li role="option" tabindex="0">Construcción de quinchos y terrazas exteriores</li>
+                  <li role="option" tabindex="0">Construcción de salas multiuso, gimnasios domésticos o bodegas especiales</li>
+                  <li role="option" tabindex="0">Construcción de segundos pisos y mansardas</li>
+                  <li role="option" tabindex="0">Construcción de terrazas con quincho integrado y áreas sociales</li>
+                  <li role="option" tabindex="0">Construcción de terrazas techadas y pérgolas</li>
+                  <li role="option" tabindex="0">Construcción e instalación de piscinas particulares</li>
+                  <li role="option" tabindex="0">Diseño, planificación y ejecución de proyectos de construcción personalizados</li>
+                  <li role="option" tabindex="0">Pavimentación de accesos, entradas vehiculares y patios</li>
+                  <li role="option" tabindex="0">Remodelación completa de viviendas</li>
+                  <li role="option" tabindex="0">Otros</li>
+                </ul>
+                <input type="hidden" name="tipo_proyecto" id="projectTypeInput" value="">
+              </div>
+            </div>
+            <div class="col-12">
+              <label class="form-label d-flex justify-content-between align-items-center">
+                <span>Cuéntanos tu proyecto</span>
+                <span class="char-counter mono" id="msgCounter">0 / 1000</span>
+              </label>
+              <textarea class="form-control" id="msgTextarea" rows="4" maxlength="1000" placeholder="Ubicación del terreno, metraje aproximado, plazos..."></textarea>
+            </div>
+            <div class="col-12">
+              <button type="button" class="btn btn-je">Enviar solicitud</button>
+              <span class="mono text-faint ms-3" style="font-size:.72rem;">*versión de prueba — sin envío real</span>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="col-lg-5 reveal">
+        <div class="contact-box">
+          <div class="eyebrow mb-3">Contacto directo</div>
+          <div class="contact-line">
+            <i class="bi bi-telephone"></i>
+            <div><span class="lbl d-block">Teléfono</span><span class="val">+56 9 0000 0000</span></div>
+          </div>
+          <div class="contact-line">
+            <i class="bi bi-envelope"></i>
+            <div><span class="lbl d-block">Correo</span><span class="val">contacto@jeconstruccion.cl</span></div>
+          </div>
+          <div class="contact-line">
+            <i class="bi bi-geo-alt"></i>
+            <div><span class="lbl d-block">Zona de trabajo</span><span class="val">Región Metropolitana, Chile</span></div>
+          </div>
+          <div class="contact-line">
+            <i class="bi bi-clock"></i>
+            <div><span class="lbl d-block">Horario</span><span class="val">Lun - Vie, 09:00 - 18:00</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="je-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">
+          <img src="assets/img/logo.png" alt="Logo JE Construcción" class="je-logo-img">
+          <span class="brand-text" style="font-family:var(--font-display); font-weight:700;">JE Construcción</span>
+        </div>
+        <p style="max-width:320px; font-size:.9rem;">Ingeniería en construcción para quinchos, piscinas, estructuras metálicas y toda obra en terreno o vivienda.</p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <div class="mono mb-2" style="font-size:.7rem; color:rgba(255,255,255,.4); text-transform:uppercase;">Sitio</div>
+        <div class="d-flex flex-column gap-2" style="font-size:.9rem;">
+          <a href="#servicios">Servicios</a>
+          <a href="#proceso">Nosotros</a>
+          <a href="#galeria">Galería</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6">
+        <div class="mono mb-2" style="font-size:.7rem; color:rgba(255,255,255,.4); text-transform:uppercase;">Servicios</div>
+        <div class="d-flex flex-column gap-2" style="font-size:.9rem;">
+          <span>Quinchos</span>
+          <span>Piscinas</span>
+          <span>Estructuras metálicas</span>
+          <span>Obra a medida</span>
+        </div>
+      </div>
+      <div class="col-lg-3">
+        <div class="mono mb-2" style="font-size:.7rem; color:rgba(255,255,255,.4); text-transform:uppercase;">Síguenos</div>
+        <div class="d-flex gap-3 fs-5">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-whatsapp"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-sep">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <span class="footer-note">© 2026 JE Construcción — Ing. Construcción. Sitio de prueba piloto.</span>
+      <span class="footer-note">Hecho con Bootstrap 5.3</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
